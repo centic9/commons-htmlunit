@@ -44,7 +44,7 @@ forbiddenApisMain {
 }
 
 dependencies {
-    api 'org.htmlunit:htmlunit:5.8.0'
+    api 'org.htmlunit:htmlunit:5.9.0'
     implementation 'com.google.guava:guava:33.8.0-jre'
 
     testImplementation 'org.junit.jupiter:junit-jupiter-api:6.1.3'
@@ -57,7 +57,7 @@ dependencies {
 }
 
 wrapper {
-    gradleVersion = '9.9.2'
+    gradleVersion = '9.9.3'
 }
 
 test {
