@@ -44,7 +44,7 @@ forbiddenApisMain {
 }
 
 dependencies {
-    api 'org.htmlunit:htmlunit:5.9.0'
+    api 'org.htmlunit:htmlunit:5.10.0'
     implementation 'com.google.guava:guava:33.8.0-jre'
 
     testImplementation 'org.junit.jupiter:junit-jupiter-api:6.1.3'
